@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark" data-palette="asia">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>色彩 · Quanty Design System</title>
+  <link rel="stylesheet" href="../assets/fonts.css" />
+  <link rel="stylesheet" href="../assets/tokens.css" />
+  <link rel="stylesheet" href="../assets/base.css" />
+</head>
+<body data-page="colors" data-title="02 色彩">
+  <main class="main">
+    <div class="page-eyebrow">02 / TOKENS</div>
+    <h1 class="page-title">色彩系统</h1>
+    <p class="page-lede">
+      Quanty 的色彩规则有两条铁律：<strong>UI 是中性色</strong>，<strong>彩色必须有语义</strong>。
+      亚洲 / 欧美涨跌配色通过顶栏切换，所有色块下方的 hex 与 <code>var(--xxx)</code> 都可点击复制。
+    </p>
+
+    <!-- ============= Neutral ============= -->
+    <section class="section">
+      <h2 class="section-heading">中性色阶（Neutral）</h2>
+      <p class="section-sub">App 的底色。深色模式默认，浅色模式可切换。结构不变，只换数值。</p>
+
+      <div class="divider-text">背景 Background</div>
+      <div class="grid grid-4">
+        <div class="token-card" data-copy="var(--bg-canvas)" data-copy-label="--bg-canvas">
+          <div class="swatch" style="background:var(--bg-canvas)"></div>
+          <div>
+            <div class="token-name">bg/canvas</div>
+            <div class="token-meta">var(--bg-canvas)<br>dark · #0A0A0A<br>light · #FFFFFF</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+        <div class="token-card" data-copy="var(--bg-surface)" data-copy-label="--bg-surface">
+          <div class="swatch" style="background:var(--bg-surface)"></div>
+          <div>
+            <div class="token-name">bg/surface</div>
+            <div class="token-meta">var(--bg-surface)<br>dark · #111111<br>light · #FAFAFA</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+        <div class="token-card" data-copy="var(--bg-elevated)" data-copy-label="--bg-elevated">
+          <div class="swatch" style="background:var(--bg-elevated)"></div>
+          <div>
+            <div class="token-name">bg/elevated</div>
+            <div class="token-meta">var(--bg-elevated)<br>dark · #1A1A1A<br>light · #F4F4F5</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+        <div class="token-card" data-copy="var(--bg-inset)" data-copy-label="--bg-inset">
+          <div class="swatch" style="background:var(--bg-inset)"></div>
+          <div>
+            <div class="token-name">bg/inset</div>
+            <div class="token-meta">var(--bg-inset)<br>dark · #050505<br>light · #F9F9F9</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+      </div>
+
+      <div class="divider-text">前景 Foreground</div>
+      <div class="grid grid-4">
+        <div class="token-card" data-copy="var(--fg-primary)" data-copy-label="--fg-primary">
+          <div class="swatch" style="background:var(--fg-primary)"></div>
+          <div>
+            <div class="token-name">fg/primary</div>
+            <div class="token-meta">var(--fg-primary)<br>dark · #FAFAFA<br>light · #0A0A0A</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+        <div class="token-card" data-copy="var(--fg-secondary)" data-copy-label="--fg-secondary">
+          <div class="swatch" style="background:var(--fg-secondary)"></div>
+          <div>
+            <div class="token-name">fg/secondary</div>
+            <div class="token-meta">var(--fg-secondary)<br>dark · #A1A1AA<br>light · #52525B</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+        <div class="token-card" data-copy="var(--fg-tertiary)" data-copy-label="--fg-tertiary">
+          <div class="swatch" style="background:var(--fg-tertiary)"></div>
+          <div>
+            <div class="token-name">fg/tertiary</div>
+            <div class="token-meta">var(--fg-tertiary)<br>· #71717A</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+        <div class="token-card" data-copy="var(--fg-disabled)" data-copy-label="--fg-disabled">
+          <div class="swatch" style="background:var(--fg-disabled)"></div>
+          <div>
+            <div class="token-name">fg/disabled</div>
+            <div class="token-meta">var(--fg-disabled)<br>· #52525B</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+      </div>
+
+      <div class="divider-text">边框 Border（半透明叠加，跟随主题）</div>
+      <div class="grid grid-3">
+        <div class="token-card" data-copy="var(--border-subtle)" data-copy-label="--border-subtle">
+          <div class="swatch" style="background:var(--bg-surface); border: 1px solid var(--border-subtle);"></div>
+          <div>
+            <div class="token-name">border/subtle</div>
+            <div class="token-meta">var(--border-subtle)<br>rgba(255,255,255,0.06)</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+        <div class="token-card" data-copy="var(--border-default)" data-copy-label="--border-default">
+          <div class="swatch" style="background:var(--bg-surface); border: 1px solid var(--border-default);"></div>
+          <div>
+            <div class="token-name">border/default</div>
+            <div class="token-meta">var(--border-default)<br>rgba(255,255,255,0.10)</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+        <div class="token-card" data-copy="var(--border-strong)" data-copy-label="--border-strong">
+          <div class="swatch" style="background:var(--bg-surface); border: 1px solid var(--border-strong);"></div>
+          <div>
+            <div class="token-name">border/strong</div>
+            <div class="token-meta">var(--border-strong)<br>rgba(255,255,255,0.16)</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= Up/Down ============= -->
+    <section class="section">
+      <h2 class="section-heading">涨跌色（Up / Down）</h2>
+      <p class="section-sub">
+        受顶栏 <strong>红涨绿跌 / 绿涨红跌</strong> 切换控制。切换时所有数据样例会实时翻转。
+      </p>
+
+      <div class="grid grid-4">
+        <div class="token-card" data-copy="var(--up)" data-copy-label="--up">
+          <div class="swatch" style="background:var(--up)"></div>
+          <div>
+            <div class="token-name">up</div>
+            <div class="token-meta">var(--up)<br>切换实时变化</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+        <div class="token-card" data-copy="var(--up-strong)" data-copy-label="--up-strong">
+          <div class="swatch" style="background:var(--up-strong)"></div>
+          <div>
+            <div class="token-name">up/strong</div>
+            <div class="token-meta">var(--up-strong)<br>大涨 (&gt; +3%)</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+        <div class="token-card" data-copy="var(--down)" data-copy-label="--down">
+          <div class="swatch" style="background:var(--down)"></div>
+          <div>
+            <div class="token-name">down</div>
+            <div class="token-meta">var(--down)<br>切换实时变化</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+        <div class="token-card" data-copy="var(--down-strong)" data-copy-label="--down-strong">
+          <div class="swatch" style="background:var(--down-strong)"></div>
+          <div>
+            <div class="token-name">down/strong</div>
+            <div class="token-meta">var(--down-strong)<br>大跌 (&lt; -3%)</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top: 24px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 16px;">
+          <div>
+            <div style="font-size:13px; color:var(--fg-tertiary); margin-bottom: 4px;">实时演示</div>
+            <div style="font-size:15px; font-weight:600;">切换顶栏配色，观察以下数据样例</div>
+          </div>
+          <span class="badge">tabular-nums</span>
+        </div>
+        <table class="table">
+          <thead>
+            <tr><th>Ticker</th><th class="num">现价</th><th class="num">涨跌幅</th><th class="num">成交量</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="ticker">NVDA</td><td class="num">142.86</td><td class="num up">+3.42%</td><td class="num">42.3M</td></tr>
+            <tr><td class="ticker">AAPL</td><td class="num">198.04</td><td class="num up">+0.85%</td><td class="num">38.1M</td></tr>
+            <tr><td class="ticker">TSLA</td><td class="num">241.05</td><td class="num down">-1.74%</td><td class="num">68.9M</td></tr>
+            <tr><td class="ticker">BTC</td><td class="num">68,420.12</td><td class="num down">-2.18%</td><td class="num">$24.5B</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============= Sentiment ============= -->
+    <section class="section">
+      <h2 class="section-heading">情感色（Sentiment）</h2>
+      <p class="section-sub">
+        固定为 <strong>绿=利好 / 红=利空</strong>，与全球情绪研究惯例一致，<strong>不随涨跌配色翻转</strong>。
+        用色块 + 文字标签呈现，避免与涨跌色撞色。
+      </p>
+      <div class="grid grid-3">
+        <div class="token-card" data-copy="var(--sentiment-bullish)" data-copy-label="--sentiment-bullish">
+          <div class="swatch" style="background:var(--sentiment-bullish)"></div>
+          <div>
+            <div class="token-name">sentiment/bullish</div>
+            <div class="token-meta">var(--sentiment-bullish)<br>#10B981 · 情感分 &gt; 0.3</div>
+            <div style="margin-top: 6px;"><span class="badge bullish"><span class="badge-dot"></span>利好</span></div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+        <div class="token-card" data-copy="var(--sentiment-neutral)" data-copy-label="--sentiment-neutral">
+          <div class="swatch" style="background:var(--sentiment-neutral)"></div>
+          <div>
+            <div class="token-name">sentiment/neutral</div>
+            <div class="token-meta">var(--sentiment-neutral)<br>#71717A · -0.3 ~ 0.3</div>
+            <div style="margin-top: 6px;"><span class="badge neutral"><span class="badge-dot"></span>中性</span></div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+        <div class="token-card" data-copy="var(--sentiment-bearish)" data-copy-label="--sentiment-bearish">
+          <div class="swatch" style="background:var(--sentiment-bearish)"></div>
+          <div>
+            <div class="token-name">sentiment/bearish</div>
+            <div class="token-meta">var(--sentiment-bearish)<br>#F43F5E · 情感分 &lt; -0.3</div>
+            <div style="margin-top: 6px;"><span class="badge bearish"><span class="badge-dot"></span>利空</span></div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= Risk ============= -->
+    <section class="section">
+      <h2 class="section-heading">风险与状态（Risk / Status）</h2>
+      <p class="section-sub">仅用于系统状态与风险提示，不作主题装饰色。</p>
+      <div class="grid grid-4">
+        <div class="token-card" data-copy="var(--risk-critical)" data-copy-label="--risk-critical">
+          <div class="swatch" style="background:var(--risk-critical)"></div>
+          <div>
+            <div class="token-name">risk/critical</div>
+            <div class="token-meta">var(--risk-critical)<br>#DC2626 · 严重风险</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+        <div class="token-card" data-copy="var(--risk-warning)" data-copy-label="--risk-warning">
+          <div class="swatch" style="background:var(--risk-warning)"></div>
+          <div>
+            <div class="token-name">risk/warning</div>
+            <div class="token-meta">var(--risk-warning)<br>#F59E0B · 一般风险</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+        <div class="token-card" data-copy="var(--risk-info)" data-copy-label="--risk-info">
+          <div class="swatch" style="background:var(--risk-info)"></div>
+          <div>
+            <div class="token-name">risk/info</div>
+            <div class="token-meta">var(--risk-info)<br>#3B82F6 · 提示</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+        <div class="token-card" data-copy="var(--risk-success)" data-copy-label="--risk-success">
+          <div class="swatch" style="background:var(--risk-success)"></div>
+          <div>
+            <div class="token-name">risk/success</div>
+            <div class="token-meta">var(--risk-success)<br>#10B981 · 成功</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= Brand ============= -->
+    <section class="section">
+      <h2 class="section-heading">品牌色（Brand）—— App 内禁用</h2>
+      <p class="section-sub">
+        翠绿 <code>#10B981</code> 是 <strong>品牌识别色</strong>，仅出现在 Logo / 吉祥物 / 营销页 / 邮件 / 社交头像。
+        <strong>App 数据区禁用</strong>，避免与亚洲下跌色 <code>#34D399</code> 或欧美上涨色 <code>#22C55E</code> 视觉撞色。
+      </p>
+      <div class="grid grid-3">
+        <div class="token-card" data-copy="#10B981" data-copy-label="brand/green">
+          <div class="swatch" style="background:#10B981"></div>
+          <div>
+            <div class="token-name">brand/green</div>
+            <div class="token-meta">var(--brand-green)<br>#10B981 · Logo 蜡烛 / 吉祥物</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+        <div class="token-card" data-copy="#1F2937" data-copy-label="brand/ink">
+          <div class="swatch" style="background:#1F2937"></div>
+          <div>
+            <div class="token-name">brand/ink</div>
+            <div class="token-meta">var(--brand-ink)<br>#1F2937 · 吉祥物描边</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+        <div class="token-card" data-copy="#FAFAF9" data-copy-label="brand/cream">
+          <div class="swatch" style="background:#FAFAF9"></div>
+          <div>
+            <div class="token-name">brand/cream</div>
+            <div class="token-meta">var(--brand-cream)<br>#FAFAF9 · 吉祥物脸</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+      </div>
+
+      <div class="risk-capsule" style="margin-top: 24px;">
+        <strong>⚠ 关键隔离规则</strong>
+        翠绿 <code>#10B981</code> 与下跌色 <code>#34D399</code> / 上涨色 <code>#22C55E</code> 都很接近。
+        App 内任何「品牌色装饰」必须改用 <code>var(--app-accent)</code>（深色 UI 中等于纯白）。
+        营销页 / Logo / 吉祥物中的翠绿，与 App UI 物理隔离。
+      </div>
+    </section>
+
+  </main>
+
+  <script src="../assets/chrome.js"></script>
+  <script src="../assets/preview.js"></script>
+</body>
+</html>

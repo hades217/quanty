@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark" data-palette="asia">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>间距 / 圆角 / 阴影 · Quanty Design System</title>
+  <link rel="stylesheet" href="../assets/fonts.css" />
+  <link rel="stylesheet" href="../assets/tokens.css" />
+  <link rel="stylesheet" href="../assets/base.css" />
+  <style>
+    .scale-row {
+      display: grid;
+      grid-template-columns: 120px 80px 1fr;
+      align-items: center;
+      padding: 16px 24px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .scale-row:last-child { border-bottom: none; }
+    .scale-label {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--fg-tertiary);
+    }
+    .scale-val {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--fg-primary);
+      font-weight: 500;
+    }
+    .scale-block {
+      background: var(--brand-green);
+      opacity: 0.6;
+      border-radius: 2px;
+      height: 18px;
+    }
+    [data-theme="light"] .scale-block { opacity: 0.7; }
+
+    .radius-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-default);
+      height: 96px;
+      display: grid;
+      place-items: center;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--fg-secondary);
+    }
+    .radius-card span {
+      background: var(--bg-canvas);
+      padding: 2px 8px;
+      border-radius: 4px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .shadow-card {
+      background: var(--bg-surface);
+      height: 110px;
+      border-radius: var(--radius-lg);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--fg-secondary);
+    }
+  </style>
+</head>
+<body data-page="spacing" data-title="04 间距 / 圆角 / 阴影">
+  <main class="main">
+    <div class="page-eyebrow">04 / TOKENS</div>
+    <h1 class="page-title">间距 · 圆角 · 边框 · 阴影</h1>
+    <p class="page-lede">
+      4px 基础单位的混合阶梯。优先用 1px 边框做层次，阴影只在「真正浮起来」的元素（Dropdown / Modal / Toast）上使用。
+      圆角不超过 16px，禁止玩具感。
+    </p>
+
+    <!-- ============= Spacing ============= -->
+    <section class="section">
+      <h2 class="section-heading">间距（Spacing）</h2>
+      <p class="section-sub">基于 4px，9 档可用。卡片默认 16px，区块间默认 24px。</p>
+
+      <div class="card" style="padding: 0;">
+        <div class="scale-row" data-copy="var(--spacing-1)" data-copy-label="--spacing-1">
+          <div class="scale-label">spacing/1</div>
+          <div class="scale-val">4 px</div>
+          <div class="scale-block" style="width: 4px;"></div>
+        </div>
+        <div class="scale-row" data-copy="var(--spacing-2)" data-copy-label="--spacing-2">
+          <div class="scale-label">spacing/2</div>
+          <div class="scale-val">8 px</div>
+          <div class="scale-block" style="width: 8px;"></div>
+        </div>
+        <div class="scale-row" data-copy="var(--spacing-3)" data-copy-label="--spacing-3">
+          <div class="scale-label">spacing/3</div>
+          <div class="scale-val">12 px</div>
+          <div class="scale-block" style="width: 12px;"></div>
+        </div>
+        <div class="scale-row" data-copy="var(--spacing-4)" data-copy-label="--spacing-4">
+          <div class="scale-label">spacing/4</div>
+          <div class="scale-val">16 px</div>
+          <div class="scale-block" style="width: 16px;"></div>
+        </div>
+        <div class="scale-row" data-copy="var(--spacing-5)" data-copy-label="--spacing-5">
+          <div class="scale-label">spacing/5</div>
+          <div class="scale-val">20 px</div>
+          <div class="scale-block" style="width: 20px;"></div>
+        </div>
+        <div class="scale-row" data-copy="var(--spacing-6)" data-copy-label="--spacing-6">
+          <div class="scale-label">spacing/6</div>
+          <div class="scale-val">24 px</div>
+          <div class="scale-block" style="width: 24px;"></div>
+        </div>
+        <div class="scale-row" data-copy="var(--spacing-8)" data-copy-label="--spacing-8">
+          <div class="scale-label">spacing/8</div>
+          <div class="scale-val">32 px</div>
+          <div class="scale-block" style="width: 32px;"></div>
+        </div>
+        <div class="scale-row" data-copy="var(--spacing-10)" data-copy-label="--spacing-10">
+          <div class="scale-label">spacing/10</div>
+          <div class="scale-val">40 px</div>
+          <div class="scale-block" style="width: 40px;"></div>
+        </div>
+        <div class="scale-row" data-copy="var(--spacing-12)" data-copy-label="--spacing-12">
+          <div class="scale-label">spacing/12</div>
+          <div class="scale-val">48 px</div>
+          <div class="scale-block" style="width: 48px;"></div>
+        </div>
+        <div class="scale-row" data-copy="var(--spacing-16)" data-copy-label="--spacing-16">
+          <div class="scale-label">spacing/16</div>
+          <div class="scale-val">64 px</div>
+          <div class="scale-block" style="width: 64px;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= Radius ============= -->
+    <section class="section">
+      <h2 class="section-heading">圆角（Radius）</h2>
+      <p class="section-sub">小到中等，不超过 16px。卡片默认 8px。Pill (full) 仅用于头像与圆形 Badge。</p>
+
+      <div class="grid grid-4">
+        <div class="radius-card" data-copy="var(--radius-sm)" data-copy-label="--radius-sm" style="border-radius: var(--radius-sm);">
+          <span>sm · 4 px</span>
+        </div>
+        <div class="radius-card" data-copy="var(--radius-md)" data-copy-label="--radius-md" style="border-radius: var(--radius-md);">
+          <span>md · 6 px</span>
+        </div>
+        <div class="radius-card" data-copy="var(--radius-lg)" data-copy-label="--radius-lg" style="border-radius: var(--radius-lg);">
+          <span>lg · 8 px</span>
+        </div>
+        <div class="radius-card" data-copy="var(--radius-xl)" data-copy-label="--radius-xl" style="border-radius: var(--radius-xl);">
+          <span>xl · 12 px</span>
+        </div>
+        <div class="radius-card" data-copy="var(--radius-2xl)" data-copy-label="--radius-2xl" style="border-radius: var(--radius-2xl);">
+          <span>2xl · 16 px</span>
+        </div>
+        <div class="radius-card" data-copy="var(--radius-full)" data-copy-label="--radius-full" style="border-radius: var(--radius-full); width: 96px; height: 96px;">
+          <span>full</span>
+        </div>
+        <div class="radius-card" data-copy="0" data-copy-label="--radius-none" style="border-radius: 0;">
+          <span>none · 0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= Border ============= -->
+    <section class="section">
+      <h2 class="section-heading">边框（Border）</h2>
+      <p class="section-sub">三档半透明叠加。优先用边框做层次，少用阴影。</p>
+
+      <div class="grid grid-3">
+        <div class="card" data-copy="1px solid var(--border-subtle)" data-copy-label="border/subtle" style="cursor: pointer;">
+          <div style="height: 64px; border: 1px solid var(--border-subtle); border-radius: 6px; margin-bottom: 12px;"></div>
+          <div class="token-name">border/subtle</div>
+          <div class="token-meta">rgba(255,255,255,0.06)<br>细分隔线</div>
+        </div>
+        <div class="card" data-copy="1px solid var(--border-default)" data-copy-label="border/default" style="cursor: pointer;">
+          <div style="height: 64px; border: 1px solid var(--border-default); border-radius: 6px; margin-bottom: 12px;"></div>
+          <div class="token-name">border/default</div>
+          <div class="token-meta">rgba(255,255,255,0.10)<br>卡片 · 输入框</div>
+        </div>
+        <div class="card" data-copy="1px solid var(--border-strong)" data-copy-label="border/strong" style="cursor: pointer;">
+          <div style="height: 64px; border: 1px solid var(--border-strong); border-radius: 6px; margin-bottom: 12px;"></div>
+          <div class="token-name">border/strong</div>
+          <div class="token-meta">rgba(255,255,255,0.16)<br>Hover 边框</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= Shadows ============= -->
+    <section class="section">
+      <h2 class="section-heading">阴影（Shadow）</h2>
+      <p class="section-sub">克制使用。只在 Dropdown / Popover / Toast / Modal 上出现。<strong>禁止</strong>彩色阴影或 glow。</p>
+
+      <div class="grid grid-4">
+        <div class="shadow-card" data-copy="var(--shadow-sm)" data-copy-label="--shadow-sm" style="box-shadow: var(--shadow-sm);">shadow-sm</div>
+        <div class="shadow-card" data-copy="var(--shadow-md)" data-copy-label="--shadow-md" style="box-shadow: var(--shadow-md);">shadow-md</div>
+        <div class="shadow-card" data-copy="var(--shadow-lg)" data-copy-label="--shadow-lg" style="box-shadow: var(--shadow-lg);">shadow-lg</div>
+        <div class="shadow-card" data-copy="var(--shadow-xl)" data-copy-label="--shadow-xl" style="box-shadow: var(--shadow-xl);">shadow-xl</div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="../assets/chrome.js"></script>
+  <script src="../assets/preview.js"></script>
+</body>
+</html>

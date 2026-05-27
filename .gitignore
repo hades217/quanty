@@ -1,0 +1,121 @@
+# ===== Quanty .gitignore =====
+
+# ----- Data (永远不进 git) -----
+data/
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.db
+*.sqlite
+*.sqlite3
+
+# ----- Secrets -----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# uv / poetry / pip
+.venv/
+venv/
+env/
+.python-version
+uv.lock
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+
+# mypy / ruff
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ----- Node / Next.js -----
+node_modules/
+.next/
+out/
+build/
+dist/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+
+# pnpm / npm / yarn
+.pnpm-store/
+.yarn/
+.yarn-integrity
+yarn-error.log
+npm-debug.log*
+pnpm-debug.log*
+
+# ----- Editor / OS -----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ----- Logs -----
+logs/
+*.log
+
+# ----- Docker -----
+docker-compose.override.yml
+
+# ----- Design source files (大体积, 仅保留导出物) -----
+*.sketch
+*.fig
+*.afdesign
+*.psd
+*.ai
+
+# ----- Misc -----
+.cache/
+tmp/
+temp/

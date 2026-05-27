@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark" data-palette="asia">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>通用组件 · Quanty Design System</title>
+  <link rel="stylesheet" href="../assets/fonts.css" />
+  <link rel="stylesheet" href="../assets/tokens.css" />
+  <link rel="stylesheet" href="../assets/base.css" />
+</head>
+<body data-page="components" data-title="05 通用组件">
+  <main class="main">
+    <div class="page-eyebrow">05 / COMPONENTS</div>
+    <h1 class="page-title">通用组件</h1>
+    <p class="page-lede">
+      shadcn/ui 二次定制的视觉标杆。每个组件给出 4 种状态（default / hover / focus / disabled）与可粘贴的 HTML 片段。
+      所有组件都遵守「边框优先、阴影克制、不超过 16px 圆角」的原则。
+    </p>
+
+    <!-- ============= Buttons ============= -->
+    <section class="section">
+      <h2 class="section-heading">按钮（Button）</h2>
+      <p class="section-sub">四个 variant × 三个尺寸。Primary 在深色下白底黑字、浅色下黑底白字。</p>
+
+      <div class="card">
+        <div style="display:flex; gap:12px; align-items:center; flex-wrap: wrap;">
+          <button class="btn btn-primary">添加自选股</button>
+          <button class="btn btn-secondary">导入 CSV</button>
+          <button class="btn btn-ghost">取消</button>
+          <button class="btn btn-destructive">删除</button>
+        </div>
+        <div style="display:flex; gap:12px; align-items:center; margin-top: 16px;">
+          <button class="btn btn-primary btn-sm">小尺寸</button>
+          <button class="btn btn-primary">默认</button>
+          <button class="btn btn-primary btn-lg">大尺寸</button>
+        </div>
+        <div style="display:flex; gap:12px; align-items:center; margin-top: 16px;">
+          <button class="btn btn-primary" disabled style="opacity: 0.5; cursor: not-allowed;">禁用</button>
+          <button class="btn btn-secondary" disabled style="opacity: 0.5; cursor: not-allowed;">禁用</button>
+        </div>
+
+        <pre class="code-block" style="margin-top: 20px;">&lt;button class="btn btn-primary"&gt;添加自选股&lt;/button&gt;
+&lt;button class="btn btn-secondary"&gt;导入 CSV&lt;/button&gt;
+&lt;button class="btn btn-destructive"&gt;删除&lt;/button&gt;</pre>
+      </div>
+    </section>
+
+    <!-- ============= Inputs ============= -->
+    <section class="section">
+      <h2 class="section-heading">输入框（Input）</h2>
+      <p class="section-sub">背景比卡片更深（<code>bg-inset</code>），focus 时白色 1px 边框 + 微妙 outline。</p>
+
+      <div class="card">
+        <div class="grid grid-2" style="gap: 24px;">
+          <div>
+            <label style="display:block; font-size:13px; margin-bottom:6px; color:var(--fg-secondary);">默认</label>
+            <input class="input" placeholder="搜索 ticker、新闻、策略…" />
+          </div>
+          <div>
+            <label style="display:block; font-size:13px; margin-bottom:6px; color:var(--fg-secondary);">禁用</label>
+            <input class="input" placeholder="不可输入" disabled style="opacity: 0.5; cursor: not-allowed;" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= Cards ============= -->
+    <section class="section">
+      <h2 class="section-heading">卡片（Card）</h2>
+      <p class="section-sub">三档层级：canvas → surface → elevated。卡片内嵌套用 inset（更深）反层级。</p>
+
+      <div class="grid grid-3">
+        <div class="card">
+          <div style="font-size: 11px; color: var(--fg-tertiary); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 8px;">L2 / Surface</div>
+          <div style="font-size: 15px; font-weight: 600;">默认卡片</div>
+          <div style="font-size: 13px; color: var(--fg-secondary); margin-top: 6px;">bg-surface + border-default</div>
+        </div>
+        <div class="card" style="background: var(--bg-elevated);">
+          <div style="font-size: 11px; color: var(--fg-tertiary); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 8px;">L3 / Elevated</div>
+          <div style="font-size: 15px; font-weight: 600;">Hover / Dropdown 态</div>
+          <div style="font-size: 13px; color: var(--fg-secondary); margin-top: 6px;">bg-elevated</div>
+        </div>
+        <div class="card" style="background: var(--bg-inset);">
+          <div style="font-size: 11px; color: var(--fg-tertiary); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 8px;">Inset</div>
+          <div style="font-size: 15px; font-weight: 600;">嵌套区（反层级）</div>
+          <div style="font-size: 13px; color: var(--fg-secondary); margin-top: 6px;">bg-inset · 输入框 / 代码块</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= Badges ============= -->
+    <section class="section">
+      <h2 class="section-heading">徽章（Badge / Tag / Pill）</h2>
+      <p class="section-sub">语义色塞底 + 主色文字。AI Badge 是产品独有，必须出现在所有 AI 生成内容旁。</p>
+
+      <div class="card">
+        <div style="display:flex; gap: 10px; flex-wrap: wrap; align-items: center;">
+          <span class="badge bullish"><span class="badge-dot"></span>利好</span>
+          <span class="badge neutral"><span class="badge-dot"></span>中性</span>
+          <span class="badge bearish"><span class="badge-dot"></span>利空</span>
+          <span class="badge">科技股</span>
+          <span class="badge">核心仓</span>
+          <span class="badge">3 条新闻</span>
+          <span class="ai-badge">⚡ AI 生成</span>
+        </div>
+
+        <pre class="code-block" style="margin-top: 20px;">&lt;span class="badge bullish"&gt;&lt;span class="badge-dot"&gt;&lt;/span&gt;利好&lt;/span&gt;
+&lt;span class="badge neutral"&gt;&lt;span class="badge-dot"&gt;&lt;/span&gt;中性&lt;/span&gt;
+&lt;span class="ai-badge"&gt;⚡ AI 生成&lt;/span&gt;</pre>
+      </div>
+    </section>
+
+    <!-- ============= Table ============= -->
+    <section class="section">
+      <h2 class="section-heading">表格（Table）</h2>
+      <p class="section-sub">金融场景的核心组件。表头小写大写 letter-spacing 0.06em，行高 44px，hover 浅色块。</p>
+
+      <div class="card" style="padding: 0; overflow: hidden;">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Ticker</th>
+              <th>名称</th>
+              <th class="num">现价</th>
+              <th class="num">涨跌幅</th>
+              <th class="num">成交量</th>
+              <th>情感</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="ticker">NVDA</td>
+              <td>NVIDIA</td>
+              <td class="num">142.86</td>
+              <td class="num up">+3.42%</td>
+              <td class="num">42.3M</td>
+              <td><span class="badge bullish"><span class="badge-dot"></span>利好</span></td>
+            </tr>
+            <tr>
+              <td class="ticker">AAPL</td>
+              <td>Apple</td>
+              <td class="num">198.04</td>
+              <td class="num up">+0.85%</td>
+              <td class="num">38.1M</td>
+              <td><span class="badge neutral"><span class="badge-dot"></span>中性</span></td>
+            </tr>
+            <tr>
+              <td class="ticker">TSLA</td>
+              <td>Tesla</td>
+              <td class="num">241.05</td>
+              <td class="num down">-1.74%</td>
+              <td class="num">68.9M</td>
+              <td><span class="badge bearish"><span class="badge-dot"></span>利空</span></td>
+            </tr>
+            <tr>
+              <td class="ticker">BTC</td>
+              <td>Bitcoin</td>
+              <td class="num">68,420.12</td>
+              <td class="num down">-2.18%</td>
+              <td class="num">$24.5B</td>
+              <td><span class="badge neutral"><span class="badge-dot"></span>中性</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============= Modal ============= -->
+    <section class="section">
+      <h2 class="section-heading">Modal · Toast · Dropdown</h2>
+      <p class="section-sub">浮层元素用阴影 + 1px 边框。背景 backdrop-blur 8px。</p>
+
+      <div class="grid grid-2">
+        <div style="position: relative; min-height: 220px; background: var(--bg-inset); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); overflow: hidden;">
+          <div style="position: absolute; inset: 0; background: rgba(0,0,0,0.4); backdrop-filter: blur(8px);"></div>
+          <div style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 80%; background: var(--bg-surface); border: 1px solid var(--border-default); border-radius: 12px; padding: 20px; box-shadow: var(--shadow-xl);">
+            <div style="font-size: 15px; font-weight: 600; margin-bottom: 4px;">删除自选股</div>
+            <div style="font-size: 13px; color: var(--fg-secondary); margin-bottom: 16px;">将从「科技股」分组移除 NVDA。此操作可恢复。</div>
+            <div style="display: flex; gap: 8px; justify-content: flex-end;">
+              <button class="btn btn-secondary btn-sm">取消</button>
+              <button class="btn btn-destructive btn-sm">确认删除</button>
+            </div>
+          </div>
+          <div style="position: absolute; bottom: 8px; left: 12px; font-family: var(--font-mono); font-size: 10px; color: var(--fg-tertiary);">Modal — shadow-xl + backdrop-blur</div>
+        </div>
+
+        <div style="position: relative; min-height: 220px; background: var(--bg-inset); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); overflow: hidden; padding: 16px;">
+          <div class="toast" style="position: static; box-shadow: var(--shadow-lg);">
+            <div>已复制 <code>var(--bg-canvas)</code></div>
+            <small>剪贴板已更新</small>
+          </div>
+          <div class="toast" style="position: static; margin-top: 8px; border-left-color: var(--risk-warning);">
+            <div>NVDA 价格异动</div>
+            <small>10 分钟内涨幅 +2.5%</small>
+          </div>
+          <div style="position: absolute; bottom: 8px; left: 12px; font-family: var(--font-mono); font-size: 10px; color: var(--fg-tertiary);">Toast — 右上角，4s 自动关闭</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= Keyboard ============= -->
+    <section class="section">
+      <h2 class="section-heading">键盘 / 全局搜索</h2>
+      <p class="section-sub">Spotlight 风格的 Ctrl+K 搜索，顶栏唤起。</p>
+      <div class="card">
+        <div style="display: flex; gap: 8px; align-items: center; padding: 6px 12px; background: var(--bg-inset); border: 1px solid var(--border-default); border-radius: 8px; max-width: 480px;">
+          <span style="color: var(--fg-tertiary);">⌕</span>
+          <span style="flex: 1; color: var(--fg-tertiary);">搜索 ticker / 新闻 / 策略…</span>
+          <span class="kbd">⌘</span>
+          <span class="kbd">K</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="../assets/chrome.js"></script>
+  <script src="../assets/preview.js"></script>
+</body>
+</html>

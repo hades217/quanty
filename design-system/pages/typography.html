@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark" data-palette="asia">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>字体 · Quanty Design System</title>
+  <link rel="stylesheet" href="../assets/fonts.css" />
+  <link rel="stylesheet" href="../assets/tokens.css" />
+  <link rel="stylesheet" href="../assets/base.css" />
+</head>
+<body data-page="typography" data-title="03 字体">
+  <main class="main">
+    <div class="page-eyebrow">03 / TOKENS</div>
+    <h1 class="page-title">字体系统</h1>
+    <p class="page-lede">
+      Inter 做正文与标题（中文自动 fallback 苹方）、JetBrains Mono 做所有数字与代码、
+      Source Serif 仅在营销页 Hero 用一次。所有数字强制 <code>font-variant-numeric: tabular-nums</code>。
+    </p>
+
+    <!-- ============= Families ============= -->
+    <section class="section">
+      <h2 class="section-heading">字体族</h2>
+      <p class="section-sub">三个 token，三种用途。</p>
+
+      <div class="grid grid-3">
+        <div class="token-card" data-copy='"Inter", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif' data-copy-label="--font-sans">
+          <div style="font-family: var(--font-sans); font-size: 32px; font-weight: 600; letter-spacing: -0.01em;">Aa 量小白</div>
+          <div>
+            <div class="token-name">font/sans · Inter</div>
+            <div class="token-meta">var(--font-sans)<br>Body · Heading · UI 默认</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+
+        <div class="token-card" data-copy='"JetBrains Mono", "SF Mono", "Menlo", monospace' data-copy-label="--font-mono">
+          <div style="font-family: var(--font-mono); font-size: 28px; font-weight: 500; letter-spacing: -0.005em;" class="tabular">+2.34% / -1.05%</div>
+          <div>
+            <div class="token-name">font/mono · JetBrains Mono</div>
+            <div class="token-meta">var(--font-mono)<br>所有数字 · ticker · 代码</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+
+        <div class="token-card" data-copy='"Source Serif 4", "Songti SC", serif' data-copy-label="--font-serif">
+          <div style="font-family: var(--font-serif); font-size: 32px; font-style: italic; font-weight: 500;">Quant for the rest of us</div>
+          <div>
+            <div class="token-name">font/serif · Source Serif</div>
+            <div class="token-meta">var(--font-serif)<br>仅营销页 Hero · App 内禁用</div>
+          </div>
+          <button class="copy-btn" type="button">复制</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= Type Scale ============= -->
+    <section class="section">
+      <h2 class="section-heading">字体阶梯（Type Scale）</h2>
+      <p class="section-sub">12 档，从营销 Hero 到 caption。所有标题字距 -0.01em，正文 0，overline 0.08em。</p>
+
+      <div class="card" style="padding: 0 24px;">
+        <div class="type-row">
+          <div class="type-label">display-2xl</div>
+          <div class="type-spec">60 · 1.05</div>
+          <div class="type-sample" style="font-size: 60px; font-weight: 600; line-height: 1.05; letter-spacing: -0.02em;">懂金融的 AI 朋友</div>
+        </div>
+        <div class="type-row">
+          <div class="type-label">display-xl</div>
+          <div class="type-spec">48 · 1.1</div>
+          <div class="type-sample" style="font-size: 48px; font-weight: 600; line-height: 1.1; letter-spacing: -0.02em;">不预测，只整理</div>
+        </div>
+        <div class="type-row">
+          <div class="type-label">display-lg</div>
+          <div class="type-spec">36 · 1.15</div>
+          <div class="type-sample" style="font-size: 36px; font-weight: 600; line-height: 1.15; letter-spacing: -0.01em;">$2.3T 总市值</div>
+        </div>
+        <div class="type-row">
+          <div class="type-label">heading-xl</div>
+          <div class="type-spec">28 · 1.2</div>
+          <div class="type-sample" style="font-size: 28px; font-weight: 600; line-height: 1.2; letter-spacing: -0.01em;">今日值得关注</div>
+        </div>
+        <div class="type-row">
+          <div class="type-label">heading-lg</div>
+          <div class="type-spec">22 · 1.3</div>
+          <div class="type-sample" style="font-size: 22px; font-weight: 600; line-height: 1.3;">NVIDIA Q4 营收超预期</div>
+        </div>
+        <div class="type-row">
+          <div class="type-label">heading-md</div>
+          <div class="type-spec">18 · 1.4</div>
+          <div class="type-sample" style="font-size: 18px; font-weight: 600; line-height: 1.4;">风险提示</div>
+        </div>
+        <div class="type-row">
+          <div class="type-label">heading-sm</div>
+          <div class="type-spec">15 · 1.4</div>
+          <div class="type-sample" style="font-size: 15px; font-weight: 600;">财报临近，注意波动</div>
+        </div>
+        <div class="type-row">
+          <div class="type-label">body-lg</div>
+          <div class="type-spec">16 · 1.6</div>
+          <div class="type-sample" style="font-size: 16px; line-height: 1.6;">每条新闻都附带 AI 摘要、情感分数与原文链接，关键信号要求原文 grep 命中。</div>
+        </div>
+        <div class="type-row">
+          <div class="type-label">body-md</div>
+          <div class="type-spec">14 · 1.55</div>
+          <div class="type-sample" style="font-size: 14px; line-height: 1.55;">默认正文。表格、卡片、列表项的文字主体。</div>
+        </div>
+        <div class="type-row">
+          <div class="type-label">body-sm</div>
+          <div class="type-spec">13 · 1.5</div>
+          <div class="type-sample" style="font-size: 13px; line-height: 1.5; color: var(--fg-secondary);">辅助文字、时间戳后缀、徽章下方的说明。</div>
+        </div>
+        <div class="type-row">
+          <div class="type-label">caption</div>
+          <div class="type-spec">12 · 1.4</div>
+          <div class="type-sample" style="font-size: 12px; font-weight: 500; color: var(--fg-tertiary);">2 小时前 · Alpha Vantage</div>
+        </div>
+        <div class="type-row" style="border-bottom: none;">
+          <div class="type-label">overline</div>
+          <div class="type-spec">11 · 0.08em</div>
+          <div class="type-sample" style="font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-tertiary);">TODAY'S BRIEFING</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============= Numbers ============= -->
+    <section class="section">
+      <h2 class="section-heading">数字阶梯（独立）</h2>
+      <p class="section-sub">所有数字独立于文字阶梯，强制 tabular-nums。等宽对齐是金融阅读的基础。</p>
+      <div class="card">
+        <div style="display:grid; grid-template-columns: 140px 80px 1fr; gap: 0; align-items: baseline;">
+          <div style="font-family: var(--font-mono); font-size: 12px; color: var(--fg-tertiary); padding: 16px 0; border-bottom: 1px solid var(--border-subtle);">num-hero</div>
+          <div style="font-family: var(--font-mono); font-size: 11px; color: var(--fg-tertiary); padding: 16px 0; border-bottom: 1px solid var(--border-subtle);">56 · 600</div>
+          <div class="tabular" style="font-size: 56px; font-weight: 600; line-height: 1.05; letter-spacing: -0.02em; padding: 16px 0; border-bottom: 1px solid var(--border-subtle);">68,420.12</div>
+
+          <div style="font-family: var(--font-mono); font-size: 12px; color: var(--fg-tertiary); padding: 16px 0; border-bottom: 1px solid var(--border-subtle);">num-xl</div>
+          <div style="font-family: var(--font-mono); font-size: 11px; color: var(--fg-tertiary); padding: 16px 0; border-bottom: 1px solid var(--border-subtle);">36 · 600</div>
+          <div class="tabular" style="font-size: 36px; font-weight: 600; letter-spacing: -0.01em; padding: 16px 0; border-bottom: 1px solid var(--border-subtle);">142.86</div>
+
+          <div style="font-family: var(--font-mono); font-size: 12px; color: var(--fg-tertiary); padding: 16px 0; border-bottom: 1px solid var(--border-subtle);">num-lg</div>
+          <div style="font-family: var(--font-mono); font-size: 11px; color: var(--fg-tertiary); padding: 16px 0; border-bottom: 1px solid var(--border-subtle);">24 · 500</div>
+          <div class="tabular" style="font-size: 24px; font-weight: 500; padding: 16px 0; border-bottom: 1px solid var(--border-subtle);"><span class="up">+3.42%</span></div>
+
+          <div style="font-family: var(--font-mono); font-size: 12px; color: var(--fg-tertiary); padding: 16px 0; border-bottom: 1px solid var(--border-subtle);">num-md</div>
+          <div style="font-family: var(--font-mono); font-size: 11px; color: var(--fg-tertiary); padding: 16px 0; border-bottom: 1px solid var(--border-subtle);">16 · 500</div>
+          <div class="tabular" style="font-size: 16px; font-weight: 500; padding: 16px 0; border-bottom: 1px solid var(--border-subtle);">42.3M 成交</div>
+
+          <div style="font-family: var(--font-mono); font-size: 12px; color: var(--fg-tertiary); padding: 16px 0;">num-sm</div>
+          <div style="font-family: var(--font-mono); font-size: 11px; color: var(--fg-tertiary); padding: 16px 0;">13 · 500</div>
+          <div class="tabular" style="font-size: 13px; font-weight: 500; padding: 16px 0;">9,876,543.21</div>
+        </div>
+      </div>
+
+      <div class="risk-capsule" style="margin-top: 24px;">
+        <strong>⚠ tabular-nums 是非可选项</strong>
+        所有股价、涨跌幅、情感分数、成交量必须使用 <code>.tabular</code>。
+        没有 tabular 的数字在表格中会因为字宽不同而错位，破坏对比阅读。
+      </div>
+    </section>
+
+    <!-- ============= Bilingual ============= -->
+    <section class="section">
+      <h2 class="section-heading">中英文混排</h2>
+      <p class="section-sub">中文界面下，英文 ticker 与单位与中文之间应有空隙（PangGu 规则）。</p>
+
+      <div class="grid grid-2">
+        <div class="card">
+          <div style="font-size: 11px; color: var(--fg-tertiary); margin-bottom: 8px; letter-spacing: 0.08em; text-transform: uppercase;">中文界面</div>
+          <div style="font-size: 16px; line-height: 1.7;">
+            NVIDIA 今天有 3 条利好新闻，过去类似情况后 5 日平均涨 2.3%，胜率 58%。
+            <br><span style="color: var(--fg-tertiary); font-size: 13px;">市值 $2.3T · PE 68.5 · 下次财报 2026-08-21</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div style="font-size: 11px; color: var(--fg-tertiary); margin-bottom: 8px; letter-spacing: 0.08em; text-transform: uppercase;">English UI</div>
+          <div style="font-size: 16px; line-height: 1.7;">
+            NVIDIA has 3 bullish news today; historical 5-day return averaged +2.3% with 58% win rate.
+            <br><span style="color: var(--fg-tertiary); font-size: 13px;">Cap $2.3T · PE 68.5 · Next earnings Aug 21, 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="../assets/chrome.js"></script>
+  <script src="../assets/preview.js"></script>
+</body>
+</html>

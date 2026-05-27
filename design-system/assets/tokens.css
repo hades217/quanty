@@ -1,0 +1,186 @@
+/* =============================================================
+   Quanty · 量小白 — Design Tokens
+   Mirror of design.md §13.2 + v0.2 additions
+   4 combinations: theme={dark|light} × palette={asia|us}
+   ============================================================= */
+
+:root {
+  /* ---------- Neutral (Dark, default) ---------- */
+  --bg-canvas: #0A0A0A;
+  --bg-surface: #111111;
+  --bg-elevated: #1A1A1A;
+  --bg-inset: #050505;
+
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-default: rgba(255, 255, 255, 0.10);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  --fg-primary: #FAFAFA;
+  --fg-secondary: #A1A1AA;
+  --fg-tertiary: #71717A;
+  --fg-disabled: #52525B;
+
+  /* ---------- Semantic — Asia palette (default: red-up green-down) ---------- */
+  --up: #FF453A;
+  --up-strong: #FF3B30;
+  --up-bg: rgba(255, 69, 58, 0.12);
+
+  --down: #34D399;
+  --down-strong: #00C896;
+  --down-bg: rgba(52, 211, 153, 0.12);
+
+  --flat: #71717A;
+
+  /* ---------- Sentiment (locked: green-bullish red-bearish, regardless of palette) ---------- */
+  --sentiment-bullish: #10B981;
+  --sentiment-bullish-bg: rgba(16, 185, 129, 0.10);
+  --sentiment-neutral: #71717A;
+  --sentiment-neutral-bg: rgba(113, 113, 122, 0.10);
+  --sentiment-bearish: #F43F5E;
+  --sentiment-bearish-bg: rgba(244, 63, 94, 0.10);
+
+  /* ---------- Risk / Status ---------- */
+  --risk-critical: #DC2626;
+  --risk-warning: #F59E0B;
+  --risk-info: #3B82F6;
+  --risk-success: #10B981;
+
+  /* ---------- Brand colors (Logo / Mascot / Marketing only — NOT in App data zone) ---------- */
+  --brand-green: #10B981;
+  --brand-ink: #1F2937;
+  --brand-cream: #FAFAF9;
+  --brand-glow: rgba(16, 185, 129, 0.06);
+
+  /* ---------- App accent (inside dark UI) ---------- */
+  --app-accent: #FAFAFA;
+
+  /* ---------- Radii ---------- */
+  --radius-none: 0;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-full: 9999px;
+
+  /* ---------- Spacing (4px base) ---------- */
+  --spacing-0: 0;
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+  --spacing-16: 64px;
+  --spacing-24: 96px;
+
+  /* ---------- Shadows ---------- */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  --shadow-xl: 0 16px 64px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.08);
+
+  /* ---------- Typography ---------- */
+  --font-sans: "Inter", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", "Menlo", monospace;
+  --font-serif: "Source Serif 4", "Songti SC", serif;
+
+  /* Type scale */
+  --text-display-2xl: 60px;
+  --text-display-xl: 48px;
+  --text-display-lg: 36px;
+  --text-heading-xl: 28px;
+  --text-heading-lg: 22px;
+  --text-heading-md: 18px;
+  --text-heading-sm: 15px;
+  --text-body-lg: 16px;
+  --text-body-md: 14px;
+  --text-body-sm: 13px;
+  --text-caption: 12px;
+  --text-overline: 11px;
+
+  /* Number scale (always tabular) */
+  --num-hero: 56px;
+  --num-xl: 36px;
+  --num-lg: 24px;
+  --num-md: 16px;
+  --num-sm: 13px;
+
+  /* ---------- Z-index ---------- */
+  --z-nav: 50;
+  --z-dropdown: 60;
+  --z-modal: 80;
+  --z-toast: 90;
+}
+
+/* =============================================================
+   Light theme overrides (only color tokens, structure unchanged)
+   ============================================================= */
+[data-theme="light"] {
+  --bg-canvas: #FFFFFF;
+  --bg-surface: #FAFAFA;
+  --bg-elevated: #F4F4F5;
+  --bg-inset: #F9F9F9;
+
+  --border-subtle: rgba(0, 0, 0, 0.05);
+  --border-default: rgba(0, 0, 0, 0.08);
+  --border-strong: rgba(0, 0, 0, 0.14);
+
+  --fg-primary: #0A0A0A;
+  --fg-secondary: #52525B;
+  --fg-tertiary: #71717A;
+  --fg-disabled: #A1A1AA;
+
+  --app-accent: #0A0A0A;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08), 0 0 0 1px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.10), 0 0 0 1px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 16px 64px rgba(0, 0, 0, 0.14), 0 0 0 1px rgba(0, 0, 0, 0.05);
+
+  /* Slightly desaturated semantic colors for light backgrounds */
+  --up: #E11D48;
+  --up-strong: #BE123C;
+  --down: #059669;
+  --down-strong: #047857;
+}
+
+/* =============================================================
+   US palette: green-up red-down
+   Applies on top of either theme.
+   ============================================================= */
+[data-palette="us"] {
+  --up: #22C55E;
+  --up-strong: #16A34A;
+  --up-bg: rgba(34, 197, 94, 0.12);
+
+  --down: #EF4444;
+  --down-strong: #DC2626;
+  --down-bg: rgba(239, 68, 68, 0.12);
+}
+
+[data-theme="light"][data-palette="us"] {
+  --up: #16A34A;
+  --up-strong: #15803D;
+  --down: #DC2626;
+  --down-strong: #B91C1C;
+}
+
+/* =============================================================
+   Utility classes used throughout the site
+   ============================================================= */
+.tabular {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1, "zero" 1;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+.up   { color: var(--up); }
+.down { color: var(--down); }
+.flat { color: var(--flat); }

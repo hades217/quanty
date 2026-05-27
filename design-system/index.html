@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark" data-palette="asia">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quanty · Design System</title>
+  <link rel="stylesheet" href="assets/fonts.css" />
+  <link rel="stylesheet" href="assets/tokens.css" />
+  <link rel="stylesheet" href="assets/base.css" />
+  <style>
+    /* Home-only styles */
+    .hero {
+      padding: 64px 0 32px;
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 40px;
+    }
+    .hero h1 {
+      font-size: 48px;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      font-weight: 600;
+      margin: 0 0 12px;
+    }
+    .hero h1 .accent { color: var(--brand-green); }
+    .hero p {
+      font-size: 17px;
+      color: var(--fg-secondary);
+      max-width: 60ch;
+      margin: 0 0 24px;
+      line-height: 1.6;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .meta-row {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-top: 32px;
+      font-size: 12px;
+      color: var(--fg-tertiary);
+      font-family: var(--font-mono);
+    }
+    .meta-row span strong {
+      color: var(--fg-secondary);
+      font-weight: 500;
+      margin-right: 4px;
+    }
+
+    .nav-card {
+      position: relative;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-default);
+      border-radius: var(--radius-lg);
+      padding: 20px 20px 24px;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-height: 220px;
+      transition: border-color 150ms ease, transform 150ms ease, background 150ms ease;
+    }
+    .nav-card:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-elevated);
+    }
+    .nav-card .nav-num {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--fg-tertiary);
+      letter-spacing: 0.04em;
+    }
+    .nav-card h3 {
+      font-size: 17px;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.005em;
+    }
+    .nav-card p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--fg-secondary);
+      line-height: 1.55;
+    }
+    .nav-card .preview-zone {
+      margin-top: auto;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    /* Preview chip styles */
+    .chip-row { display: flex; gap: 6px; }
+    .chip-color {
+      width: 24px; height: 24px; border-radius: 4px;
+      border: 1px solid var(--border-subtle);
+    }
+    .aa {
+      font-size: 36px; line-height: 1; font-weight: 600; letter-spacing: -0.02em;
+      color: var(--fg-primary);
+    }
+    .aa small {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--fg-tertiary);
+      margin-left: 8px;
+    }
+    .spc-blocks { display: flex; align-items: flex-end; gap: 6px; }
+    .spc-blocks div {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-default);
+      border-radius: 4px;
+    }
+    .mini-btn-row { display: flex; gap: 8px; }
+
+    .footnote {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 12px;
+      color: var(--fg-tertiary);
+      line-height: 1.7;
+    }
+  </style>
+</head>
+<body data-page="home" data-title="">
+  <main class="main" style="max-width:1200px;">
+    <section class="hero">
+      <div class="page-eyebrow">v0.2 · 2026-05-27</div>
+      <h1>懂金融的 <span class="accent">AI 朋友</span><br />的设计系统</h1>
+      <p>
+        Quanty · 量小白的视觉与组件契约：色彩、字体、间距、组件、金融业务样例、Logo 与吉祥物。
+        全部 token 通过 CSS Variables 暴露，可一键切换深 / 浅主题与 亚洲 / 欧美 涨跌配色，每个 token 都可点击复制。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="pages/colors.html">浏览色彩系统</a>
+        <a class="btn btn-secondary" href="pages/finance.html">看金融业务样例</a>
+        <a class="btn btn-ghost" href="pages/mascot.html">见见量小白 →</a>
+      </div>
+      <div class="meta-row">
+        <span><strong>原则</strong>克制是底色 · 黑即是高级 · 数字优先</span>
+        <span><strong>主色</strong>翠绿 #10B981（仅 Logo / 吉祥物）</span>
+        <span><strong>UI 基底</strong>近黑 + 高对比白字</span>
+        <span><strong>参考</strong>ElevenLabs</span>
+      </div>
+    </section>
+
+    <div class="grid grid-3">
+
+      <a class="nav-card" href="pages/brand.html">
+        <div class="nav-num">01 · BRAND</div>
+        <h3>品牌身份</h3>
+        <p>名字、Slogan、域名、品牌人格、衍生命名（Quanty Brain / Brief / Lab / Pro / Lens）。</p>
+        <div class="preview-zone">
+          <span style="font-size:28px;font-weight:700;letter-spacing:-0.02em;">Quanty</span>
+          <span style="color:var(--brand-green);font-size:28px;font-weight:700;">·</span>
+          <span style="font-size:18px;font-weight:600;">量小白</span>
+        </div>
+      </a>
+
+      <a class="nav-card" href="pages/colors.html">
+        <div class="nav-num">02 · TOKENS</div>
+        <h3>色彩系统</h3>
+        <p>中性色阶、亚洲/欧美涨跌配色、情感色、风险色，以及品牌色与 App 装饰色的物理隔离规则。</p>
+        <div class="preview-zone chip-row">
+          <span class="chip-color" style="background:#FAFAFA"></span>
+          <span class="chip-color" style="background:#FF453A"></span>
+          <span class="chip-color" style="background:#34D399"></span>
+          <span class="chip-color" style="background:#10B981"></span>
+          <span class="chip-color" style="background:#F43F5E"></span>
+          <span class="chip-color" style="background:#F59E0B"></span>
+          <span class="chip-color" style="background:#71717A"></span>
+        </div>
+      </a>
+
+      <a class="nav-card" href="pages/typography.html">
+        <div class="nav-num">03 · TOKENS</div>
+        <h3>字体</h3>
+        <p>Inter / JetBrains Mono 双族；display / heading / body / caption 完整 type scale；数字 tabular。</p>
+        <div class="preview-zone">
+          <span class="aa">Aa<small>1234.56</small></span>
+        </div>
+      </a>
+
+      <a class="nav-card" href="pages/spacing.html">
+        <div class="nav-num">04 · TOKENS</div>
+        <h3>间距 / 圆角 / 阴影</h3>
+        <p>4px 基础单位，spacing 9 档；圆角 7 档（不超过 16px）；优先用 1px 边框替代阴影做层次。</p>
+        <div class="preview-zone spc-blocks">
+          <div style="width:14px;height:14px;border-radius:4px"></div>
+          <div style="width:22px;height:22px;border-radius:6px"></div>
+          <div style="width:34px;height:34px;border-radius:8px"></div>
+          <div style="width:46px;height:46px;border-radius:12px"></div>
+        </div>
+      </a>
+
+      <a class="nav-card" href="pages/components.html">
+        <div class="nav-num">05 · COMPONENTS</div>
+        <h3>通用组件</h3>
+        <p>按钮、输入、卡片、表格、徽章、Modal、Toast、AI Badge —— shadcn/ui 二次定制的视觉标杆。</p>
+        <div class="preview-zone mini-btn-row">
+          <button class="btn btn-primary btn-sm" type="button">主操作</button>
+          <button class="btn btn-secondary btn-sm" type="button">次级</button>
+          <span class="badge bullish"><span class="badge-dot"></span>利好</span>
+        </div>
+      </a>
+
+      <a class="nav-card" href="pages/finance.html">
+        <div class="nav-num">06 · COMPONENTS</div>
+        <h3>金融业务样例</h3>
+        <p>涨跌单元格、情感曲线、风险胶囊、信号双栏、AI Badge、新闻条目、DataStat、K 线占位。</p>
+        <div class="preview-zone" style="gap:14px;">
+          <span class="tabular up" style="font-weight:600">+2.34%</span>
+          <span class="tabular down" style="font-weight:600">-1.05%</span>
+          <span class="badge bullish"><span class="badge-dot"></span>利好</span>
+        </div>
+      </a>
+
+      <a class="nav-card" href="pages/logo.html">
+        <div class="nav-num">07 · BRAND</div>
+        <h3>Logo</h3>
+        <p>Quanty Lockup（吉祥物 + 字标）+ Wordmark 紧凑版 + Favicon 三轨；Q 字尾自带翠绿 K 线 spark。</p>
+        <div class="preview-zone" style="gap:10px; align-items:center;">
+          <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+            <text x="2" y="32" font-family="Inter, sans-serif" font-size="34" font-weight="700" fill="currentColor">Q</text>
+            <rect x="22" y="22" width="14" height="4" fill="#10B981" rx="1" transform="rotate(45 29 24)"/>
+          </svg>
+          <span style="font-size:22px;font-weight:600;letter-spacing:-0.01em;">uanty</span>
+        </div>
+      </a>
+
+      <a class="nav-card" href="pages/mascot.html">
+        <div class="nav-num">08 · BRAND</div>
+        <h3>吉祥物 · 量小白</h3>
+        <p>角色定位、8 表情系统、产品场景应用、克制使用矩阵；数据时刻闭嘴，情绪时刻陪伴。</p>
+        <div class="preview-zone" style="gap:12px;">
+          <!-- Mini mascot peek -->
+          <svg width="42" height="42" viewBox="0 0 60 60" aria-hidden="true">
+            <ellipse cx="30" cy="28" rx="22" ry="20" fill="#FAFAF9" stroke="#1F2937" stroke-width="2.5"/>
+            <line x1="14" y1="20" x2="22" y2="17" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="38" y1="17" x2="46" y2="20" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
+            <rect x="12" y="24" width="14" height="11" fill="none" stroke="#1F2937" stroke-width="2" rx="2"/>
+            <rect x="34" y="24" width="14" height="11" fill="none" stroke="#1F2937" stroke-width="2" rx="2"/>
+            <line x1="26" y1="29" x2="34" y2="29" stroke="#1F2937" stroke-width="2"/>
+            <circle cx="19" cy="30" r="2.5" fill="#1F2937"/>
+            <circle cx="41" cy="30" r="2.5" fill="#1F2937"/>
+          </svg>
+          <span style="font-size:13px;color:var(--fg-secondary);">"我也不确定，但数据是这样说的……"</span>
+        </div>
+      </a>
+
+    </div>
+
+    <div class="footnote">
+      Quanty · 量小白 — Design System v0.2 · 配套 <code>design.md</code> / <code>PRD.md</code><br />
+      纯静态 HTML + CSS Variables 实现，无构建。所有 token 通过顶栏 toggle 实时切换 · 点击 token 卡片复制。<br />
+      <span style="color:var(--brand-green)">禁用清单</span>：构建工具 · React / Vue · Tailwind · 图表库 · 服务端依赖。
+    </div>
+  </main>
+
+  <script src="assets/chrome.js"></script>
+  <script src="assets/preview.js"></script>
+</body>
+</html>

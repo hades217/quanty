@@ -1,0 +1,15 @@
+<svg width="240" height="240" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+  <!-- 方向 A: Q-Candle 极简字母标 -->
+  <!-- 风格: ElevenLabs 极简, Linear/Vercel 几何感 -->
+  <rect width="240" height="240" fill="#0A0A0A" rx="32"/>
+
+  <!-- Q 字母主体：圆环 -->
+  <circle cx="120" cy="120" r="56" fill="none" stroke="#FAFAFA" stroke-width="14"/>
+
+  <!-- Q 的尾巴：一根上扬的绿色蜡烛 (实心 candle body + 上下影线) -->
+  <!-- 影线 -->
+  <line x1="168" y1="148" x2="200" y2="180" stroke="#10B981" stroke-width="4" stroke-linecap="round"/>
+  <!-- 蜡烛实体 -->
+  <rect x="172" y="152" width="14" height="22" fill="#10B981" rx="2"
+        transform="rotate(45 179 163)"/>
+</svg>
